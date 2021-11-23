@@ -19,4 +19,3 @@
 # Pull Requests
 * link issues
 * add reviewer
-* 
