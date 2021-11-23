@@ -1,8 +1,8 @@
-In this project we are following the agile methodology.
+In this project we are following the agile methodology with sprints.
 
-# 1. Plan
-* Add new `Milestone` for the next sprint
-* Meet as a team to fill `Project/Current Sprint Board` with planned issues
+# 1. Plan meeting
+* Add new `Milestone` for the next sprint with requirements
+* Fill `Projects/Current Sprint Board` with planned issues in the "todo" list
 * For every issue add current milestone and owner
 * 
 # 2. Code
