@@ -11,3 +11,10 @@
 6. Setup DevOps in CodeMagic
 7. Test "alfa" with selected users
 8. Publish
+
+## GitHub rules
+1. Issue format
+"As a <user/developer>
+I want <feature>
+Requirements:
+- verb + (ex. Change font color)"
