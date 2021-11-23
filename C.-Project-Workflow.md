@@ -15,10 +15,11 @@ In this project we are following the agile methodology with sprints.
 * UI testing
 * Backend testing
 # 4. Build and Deploy
-
+* Setup in CodeMagic
 # 5. Distribute
-
-# 6. Get feedback
+* on Play Store
+* on Apple Store
+* on GitHub
+# 6. Get user feedback
 
 # 7. Review
-
