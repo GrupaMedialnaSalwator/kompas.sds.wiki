@@ -19,7 +19,9 @@ In this project we are following the agile methodology with sprints.
 # 5. Distribute
 * on Play Store
 * on Apple Store
-* on GitHub
+* on GitHub (release artifact)
 # 6. Get user feedback
 
 # 7. Review
+* resolve unfinished issues
+* close finished issues
