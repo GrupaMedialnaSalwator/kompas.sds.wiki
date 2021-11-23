@@ -14,7 +14,7 @@
 
 ## GitHub rules
 1. Issue format
-"As a <user/developer>
+`As a <user/developer>
 I want <feature>
 Requirements:
-- verb + (ex. Change font color)"
+- verb + (ex. Change font color)`
