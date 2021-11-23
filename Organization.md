@@ -1,6 +1,6 @@
-# 1. Structure
+# 1. Project Structure
 
-# 2. Writing code
+# 2. Writing Code
 
 # 3. Testing
 
