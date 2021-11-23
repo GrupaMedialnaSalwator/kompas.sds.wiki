@@ -11,7 +11,9 @@ In this project we are following the agile methodology with sprints.
 * Review
 * Merge
 # 3. Test
-
+* Test code logic
+* Test UI
+* Test backend
 # 4. Build and Deploy
 
 # 5. Distribute
