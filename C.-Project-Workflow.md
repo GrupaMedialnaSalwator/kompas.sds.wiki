@@ -1,6 +1,9 @@
+In this project we are following the agile methodology.
+
 # 1. Plan
-* Fill `Project/Current Sprint Board` with planned issues
-* Add `Milestone` to the sprint board (naming convention: "_name")
+* Add new `Milestone` for the next sprint
+* Meet as a team to fill `Project/Current Sprint Board` with planned issues
+* For every issue add current milestone and owner
 * 
 # 2. Code
 
