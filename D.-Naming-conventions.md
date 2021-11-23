@@ -5,3 +5,6 @@
 # Milestones
 
 # Branches
+* lowercase first letter
+* no spaces
+* ex.: "
