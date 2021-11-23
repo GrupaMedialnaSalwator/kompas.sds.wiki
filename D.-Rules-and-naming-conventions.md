@@ -1,10 +1,16 @@
+# Milestones
+
 # Issues
+* add milestone
 * Capitalize first letter
 * Action verbs
 * ex.: "Do something"
-# Milestones
-
 # Branches
 * lowercase first letter
 * no spaces
-* ex.: "
+* ex.: "description"
+
+# Pull Requests
+* link issues
+* add reviewer
+* 
