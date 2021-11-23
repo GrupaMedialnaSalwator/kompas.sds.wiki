@@ -18,3 +18,5 @@
 I want <feature>
 Requirements:
 - verb + (ex. Change font color)`
+2. Reviews
+`link to issue`
