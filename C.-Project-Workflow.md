@@ -8,16 +8,16 @@ In this project we are following the agile methodology with sprints.
 * Add new branch
 * Push code with local tests
 * Pull Request
-    link to issues
-    assign reviewer
-    change Sprint Board issue to "review" and change owner to reviewer
+    - link to issues
+    - assign reviewer
+    - change Sprint Board issue to "review" and change owner to reviewer
 * Review
-- pull and build code
-- check against requirements
-- add review comments (no changing code!)
-- approve changes
+    - pull and build code
+    - check against requirements
+    - add review comments (no changing code!)
+    - approve changes
 * Merge
-- owner merges code to "dev" branch only
+    - owner merges code to "dev" branch only
 # 3. Run Automatic Tests
 * Unit testing
 * UI testing
