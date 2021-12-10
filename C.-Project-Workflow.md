@@ -8,9 +8,9 @@ In this project we are following the agile methodology with sprints.
 * Add new branch
 * Push code with local tests
 * Pull Request
-- link to issues
-- assign reviewer
-- change Sprint Board issue to "review" and change owner to reviewer
+[] link to issues
+[] assign reviewer
+[] change Sprint Board issue to "review" and change owner to reviewer
 * Review
 - pull and build code
 - check against requirements
