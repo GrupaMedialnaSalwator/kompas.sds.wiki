@@ -6,4 +6,4 @@ This page is a quick step-by-step guide for Firebase setup for a new Flutter pro
 	* In VSCode console cd to `your_project\android` and run `.\gradlew signingReport`
 
 ## Firebase project setup
-* Register the app with Firebase https://firebase.google.com/docs/flutter/setup?platform=android
+* Register the app with Firebase and add basic Firebase configuration files https://firebase.google.com/docs/flutter/setup?platform=android
