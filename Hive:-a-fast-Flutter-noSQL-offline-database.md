@@ -7,7 +7,7 @@
 <br/><br/>
 
 ## Add Hive to your project
-To add Hive to your project, follow these steps:
+To do so, follow these steps:
 1. Add Hive to your `pubspec.yaml` dependencies
 ```yaml
 dependencies:
