@@ -6,6 +6,7 @@
 [Hive](https://pub.dev/packages/hive) is a lightweight key-value (nosql) on-device database for Flutter written in Dart.
 <br/><br/>
 
+## Add Hive to your project
 To add Hive to your project, follow these steps:
 1. Add Hive to your `pubspec.yaml` dependencies
 ```yaml
