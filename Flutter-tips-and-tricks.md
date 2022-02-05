@@ -1,6 +1,6 @@
-## Assign `future<>` to a widget
+## Assign `Future<>` to a widget
 
-Below is an example of assigning a future value to a widget (requires stateful)
+`Future<>` values are often the result of db requests in `async` functions. Below is an example of assigning a `Future<>` value to a widget (requires stateful).
 ```dart
 class AchievementTracker extends StatefulWidget {
   const AchievementTracker({
