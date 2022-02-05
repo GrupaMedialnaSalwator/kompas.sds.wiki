@@ -1,4 +1,4 @@
-## Assign future<> to a widget
+## Assign `future<>` to a widget
 
 Below is an example of assigning a future value to a widget (requires stateful)
 ```dart
@@ -22,6 +22,7 @@ class _AchievementTrackerState extends State<AchievementTracker> {
   }
   @override
   Widget build(BuildContext context) {
-    return ExpansionTileCard(
-...
+    return Text("$tripScore")}
+}
+
 ```
