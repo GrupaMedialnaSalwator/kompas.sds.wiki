@@ -26,3 +26,8 @@ class _AchievementTrackerState extends State<AchievementTracker> {
 }
 
 ```
+## Fix broken flutter
+Run the following commands in terminal:
+1. `flutter clean`
+2. `flutter pub get`
+3. `flutter run`
