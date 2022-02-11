@@ -31,3 +31,14 @@ Run the following commands in terminal:
 1. `flutter clean`
 2. `flutter pub get`
 3. `flutter run`
+
+## Android SDK versions
+In `android/app/build.gradle` a developer can choose SDK Versions values
+
+`compileSdkVersion` defines which Android SDK version will be used by gradle to compile your app  
+`targetSdkVersion` defines for which Android version the app was designed and tested on  
+`minSdkVersion` defines the lower bound for your app from the user perspective (it is also used by PlayStore to filter out incompatible apps)  
+
+Ideally `compileSdkVersion`=`targetSdkVersion` = latest Android SDK Version
+
+More in [this article](https://medium.com/androiddevelopers/picking-your-compilesdkversion-minsdkversion-targetsdkversion-a098a0341ebd)
