@@ -1,0 +1,1 @@
+[kompas.sds.pl](https://kompas.sds.pl)
